@@ -35,6 +35,11 @@ In the Volumes tab:
 
 - Image: `harvester-public/almalinux-10-generic`
 
+> [!NOTE]
+> The VM images available in the `harvester-public` namespace may vary from cluster to cluster. Any Almalinux image will work with this tutorial. You can also upload your own cloud images in your tenant namespace to use with VMs on Condenser.
+> - [Almalinux](https://wiki.almalinux.org/cloud/Generic-cloud.html) (Use `GenericCloud` images)
+> - [Ubuntu](https://cloud-images.ubuntu.com/) (Use image files described as `QCow2`)
+
 In the Networks tab:
 
 - Network: `<WORKSHOP NAMESPACE>/default`
